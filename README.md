@@ -152,4 +152,8 @@ The application helps manage spare-parts inventory, monitor stock availability, 
 
 **THANK YOU FOR VISITING MY PROFILE**
 
-</div>
+</div>  ## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=alrizwan-cse&theme=radical&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
+</p>
