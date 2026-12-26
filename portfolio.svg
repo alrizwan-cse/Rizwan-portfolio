@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="650" viewBox="0 0 1280 650">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1">
+    <stop stop-color="#050509"/>
+    <stop offset=".5" stop-color="#100914"/>
+    <stop offset="1" stop-color="#050b15"/>
+  </linearGradient>
+  <linearGradient id="red" x2="1" y2="1">
+    <stop stop-color="#ff174f"/>
+    <stop offset="1" stop-color="#8b0038"/>
+  </linearGradient>
+  <linearGradient id="cyan" x2="1">
+    <stop stop-color="#00f0ff"/>
+    <stop offset="1" stop-color="#875cff"/>
+  </linearGradient>
+  <linearGradient id="panel" x2="1" y2="1">
+    <stop stop-color="#171321"/>
+    <stop offset="1" stop-color="#090d17"/>
+  </linearGradient>
+  <filter id="glow">
+    <feGaussianBlur stdDeviation="5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#ff174f" stroke-opacity=".12"/>
+  </pattern>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+    <path d="M0 0H4" stroke="#fff" stroke-opacity=".035"/>
+  </pattern>
+  <clipPath id="clip">
+    <rect width="1280" height="650" rx="22"/>
+  </clipPath>
+</defs>
+
+<g clip-path="url(#clip)">
+<rect width="1280" height="650" fill="url(#bg)"/>
+<rect width="1280" height="650" fill="url(#grid)"/>
+<rect width="1280" height="650" fill="url(#scan)"/>
+
+<!-- Background circuit graphics -->
+<g fill="none" stroke="#ff174f" stroke-opacity=".35">
+  <path d="M0 100H150V160H230 M0 115H100V190H180"/>
+  <path d="M1280 120H1140V180H1080 M1280 140H1190V220H1100"/>
+  <path d="M0 550H180V490H260 M1280 540H1120V480H1050"/>
+</g>
+<g fill="#ff174f" filter="url(#glow)">
+  <circle cx="150" cy="100" r="3"/>
+  <circle cx="1140" cy="120" r="3"/>
+  <circle cx="180" cy="550" r="3"/>
+  <circle cx="1120" cy="540" r="3"/>
+</g>
+
+<!-- Header -->
+<rect x="40" y="35" width="1200" height="580" rx="18" fill="none" stroke="#ff174f" stroke-opacity=".65"/>
+<rect x="51" y="46" width="1178" height="558" rx="14" fill="none" stroke="#00eaff" stroke-opacity=".25"/>
+
+<g font-family="Arial, sans-serif">
+  <text x="78" y="91" fill="#ff426b" font-size="15" font-weight="bold" letter-spacing="5">[ SYSTEM ONLINE ]</text>
+  <text x="1195" y="91" fill="#00eaff" font-size="13" text-anchor="end" letter-spacing="3">DEVELOPER PROFILE // 001</text>
+</g>
+
+<!-- Main Identity -->
+<g font-family="Georgia, serif">
+  <text x="78" y="180" fill="#ffffff" font-size="68" font-weight="bold" font-style="italic" letter-spacing="-2">AL RIZWAN</text>
+  <text x="82" y="228" fill="url(#red)" font-size="31" font-style="italic" font-weight="bold" letter-spacing="3">S.A.</text>
+</g>
+<rect x="80" y="250" width="420" height="3" rx="2" fill="url(#red)" filter="url(#glow)"/>
+
+<g font-family="Arial, sans-serif">
+  <text x="82" y="288" fill="#e9e4ef" font-size="20" font-weight="bold" letter-spacing="4">SOFTWARE DEVELOPER</text>
+  <text x="82" y="322" fill="#a9a6b8" font-size="15">Building intelligent interfaces.</text>
+  <text x="82" y="347" fill="#a9a6b8" font-size="15">Creating practical digital solutions.</text>
+</g>
+
+<!-- Terminal -->
+<rect x="80" y="380" width="425" height="130" rx="12" fill="#080b12" stroke="#a51d48"/>
+<rect x="80" y="380" width="425" height="29" rx="12" fill="#21101d"/>
+<circle cx="99" cy="394" r="5" fill="#ff315c"/>
+<circle cx="117" cy="394" r="5" fill="#ffc45c"/>
+<circle cx="135" cy="394" r="5" fill="#36d99a"/>
+<text x="157" y="399" fill="#b7a7c4" font-family="monospace" font-size="11">rizwan@developer:~</text>
+<g font-family="monospace" font-size="13">
+  <text x="99" y="438" fill="#00eaff">$ initialize_profile()</text>
+  <text x="99" y="463" fill="#ff5275"> &gt; Software Development</text>
+  <text x="99" y="488" fill="#b4b9c9"> &gt; Building real-world projects_</text>
+</g>
+
+<!-- Tech labels -->
+<g font-family="Arial, sans-serif" font-size="12" font-weight="bold">
+  <rect x="80" y="530" width="112" height="32" rx="7" fill="#24101d" stroke="#ff315c"/>
+  <text x="136" y="550" fill="#ff8099" text-anchor="middle">ANGULAR</text>
+  <rect x="202" y="530" width="125" height="32" rx="7" fill="#151629" stroke="#785dff"/>
+  <text x="264" y="550" fill="#b7a4ff" text-anchor="middle">.NET FRAMEWORK</text>
+  <rect x="337" y="530" width="168" height="32" rx="7" fill="#101e29" stroke="#00cce8"/>
+  <text x="421" y="550" fill="#71edff" text-anchor="middle">MICROSOFT SQL</text>
+</g>
+
+<!-- Project showcase -->
+<g font-family="Arial, sans-serif">
+  <text x="555" y="143" fill="#ff5275" font-size="14" font-weight="bold" letter-spacing="4">01 // FEATURED PROJECT</text>
+  <text x="555" y="180" fill="#ffffff" font-size="27" font-weight="bold">ERP STOCK MANAGEMENT</text>
+  <text x="555" y="204" fill="#a6a9b9" font-size="13">Inventory • Dashboard • GRN • Tracking</text>
+</g>
+
+<!-- Four mini dashboard panels -->
+<g>
+  <!-- Panel 1 -->
+  <rect x="555" y="225" width="305" height="125" rx="10" fill="url(#panel)" stroke="#9b2149"/>
+  <rect x="555" y="225" width="305" height="25" rx="8" fill="#25101d"/>
+  <text x="570" y="242" fill="#ff5578" font-family="monospace" font-size="11">01 / DASHBOARD</text>
+  <rect x="570" y="263" width="275" height="12" rx="3" fill="#ff174f"/>
+  <g fill="#aeb7c9" font-family="monospace" font-size="9">
+    <text x="575" y="291">TOTAL STOCK</text>
+    <text x="665" y="291">LOCATIONS</text>
+    <text x="760" y="291">LOW STOCK</text>
+  </g>
+  <g fill="#ffffff" font-family="Arial" font-size="17" font-weight="bold">
+    <text x="575" y="318">120+</text>
+    <text x="665" y="318">08</text>
+    <text x="760" y="318">15</text>
+  </g>
+  <path d="M570 329H845" stroke="#394052"/>
+
+  <!-- Panel 2 -->
+  <rect x="875" y="225" width="305" height="125" rx="10" fill="url(#panel)" stroke="#00bcd4"/>
+  <rect x="875" y="225" width="305" height="25" rx="8" fill="#101e2b"/>
+  <text x="890" y="242" fill="#00eaff" font-family="monospace" font-size="11">02 / MANAGE STOCK</text>
+  <rect x="890" y="263" width="275" height="14" rx="3" fill="#07556b"/>
+  <g fill="#b8c5d7" font-family="monospace" font-size="9">
+    <text x="895" y="296">CODE</text>
+    <text x="970" y="296">PART</text>
+    <text x="1080" y="296">LOCATION</text>
+    <text x="895" y="319">AF001</text>
+    <text x="970" y="319">Air Filter</text>
+    <text x="1080" y="319">Warehouse</text>
+    <text x="895" y="337">CF001</text>
+    <text x="970" y="337">Cabin Filter</text>
+  </g>
+
+  <!-- Panel 3 -->
+  <rect x="555" y="365" width="305" height="125" rx="10" fill="url(#panel)" stroke="#785dff"/>
+  <rect x="555" y="365" width="305" height="25" rx="8" fill="#19132c"/>
+  <text x="570" y="382" fill="#b59cff" font-family="monospace" font-size="11">03 / GRN ENTRY</text>
+  <g fill="#aeb7c9" font-family="monospace" font-size="10">
+    <text x="575" y="416">SUPPLIER</text>
+    <text x="715" y="416">QUANTITY</text>
+  </g>
+  <rect x="575" y="425" width="125" height="20" rx="4" fill="#242235" stroke="#51416f"/>
+  <rect x="715" y="425" width="125" height="20" rx="4" fill="#242235" stroke="#51416f"/>
+  <rect x="575" y="457" width="265" height="18" rx="5" fill="#70203d"/>
+  <text x="707" y="470" fill="#ffffff" font-family="Arial" font-size="10" text-anchor="middle">START GRN</text>
+
+  <!-- Panel 4 -->
+  <rect x="875" y="365" width="305" height="125" rx="10" fill="url(#panel)" stroke="#00bcd4"/>
+  <rect x="875" y="365" width="305" height="25" rx="8" fill="#101e2b"/>
+  <text x="890" y="382" fill="#00eaff" font-family="monospace" font-size="11">04 / GRN RECORDS</text>
+  <g font-family="monospace" font-size="10">
+    <text x="890" y="415" fill="#aeb7c9">GRN ID</text>
+    <text x="960" y="415" fill="#aeb7c9">PART</text>
+    <text x="1080" y="415" fill="#aeb7c9">STATUS</text>
+    <text x="890" y="440" fill="#ffffff">#014</text>
+    <text x="960" y="440" fill="#ffffff">Fuel Tank</text>
+    <text x="1080" y="440" fill="#42e3a4">COMPLETED</text>
+    <text x="890" y="465" fill="#ffffff">#013</text>
+    <text x="960" y="465" fill="#ffffff">Air Filter</text>
+    <text x="1080" y="465" fill="#ffc45c">PENDING</text>
+  </g>
+</g>
+
+<!-- Bottom identity -->
+<path d="M80 580H1180" stroke="#ff174f" stroke-opacity=".5"/>
+<text x="82" y="600" fill="#85899b" font-family="monospace" font-size="12">GITHUB.COM/ALRIZWAN-CSE</text>
+<text x="1180" y="600" fill="#ff5275" font-family="Georgia, serif" font-style="italic" font-size="15" text-anchor="end">Think Different. Build Better.</text>
+
+</g>
+</svg>
